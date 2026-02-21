@@ -1,0 +1,10 @@
+replicaCount: 1
+
+image:
+  repository: gcr.io/google-samples/hello-app
+  tag: "2.0"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
